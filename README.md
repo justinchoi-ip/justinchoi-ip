@@ -6,6 +6,7 @@ Photographer _ A.I. Wielder _ IP (Intellectual Property) Creator
 - Instagram: https://www.instagram.com/justinchoi.ip/
 - Archive: https://archive.org/details/@justin_choi670
 - X: https://x.com/JustinChoi58131
+- Muse:
 
 ## Typophotography_JustinChoi_260806
 
