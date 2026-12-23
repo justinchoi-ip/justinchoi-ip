@@ -1,0 +1,8 @@
+PLATFORM: Instagram
+PUBLISH_DATE: 26-12-23
+ACCOUNT: @justinchoi.ip
+URL: https://www.instagram.com/justinchoi.ip/
+
+---
+
+Total screenshot

@@ -1,0 +1,27 @@
+PLATFORM: Instagram
+PUBLISH_DATE: 26-12-15
+ACCOUNT: @justinchoi.ip
+URL: https://www.instagram.com/p/Dg98vokk11u/
+
+---
+
+⠀⠀⠀⠀⠀⠀
+*1___Microsoft logo by CleanPNG
+https://www.cleanpng.com/png-microsoft-logo-icon-four-color-squares-t776n8/
+
+*2___Microsoft AI CEO on preparing for an age of abundance | The Axios Show 2026. 12. 2.
+https://youtu.be/-IHgoWzVN2U
+
+======================
+Mustafa Suleyman (2:37 ~ 3:02)
+
+We are at a point where models are clearly capable of improving themselves, just as, you know, we've basically solved some of the grand challenges in mathematics. If there is a verifiable reward, then, you know, we're all pretty confident that these models can basically bootstrap themselves. They can get, you know, almost infinitely better.
+
+Mustafa Suleyman (3:02 ~ 3:35)
+
+And so there's sort of two dimensions of this, like, that grow. One is, can these models learn from less verifiable environments where the feedback is just a bit more subjective? And of course they can because that's what conversation is, that's what feedback from image results are. It's, you know, there's plenty of taste and aesthetic judgment in all of these things. And then the second is, like, can they define their own scores or graders, rubrics, evaluation frameworks that they can continually use to improve their own performance? And both of those seem basically to be the case, and so we're gonna have very, very powerful models soon.
+
+Mustafa Suleyman (7:01 ~ 7:19)
+
+We used to think that we were constrained by requiring verifiable rewards, but we're increasingly learning from non-verifiable rewards. The models can now write their own code to unblock themselves or to make progress when they're stuck. They can introspect on their own in a chain of thought. They can establish state or working memory. So they're building like an entire infrastructure around its improvement.
+======================
